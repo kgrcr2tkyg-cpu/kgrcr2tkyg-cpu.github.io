@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b14">
+<title>ImMisael | Official Website</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: #080b14;
+    background-image:
+        radial-gradient(ellipse at top left, #123b42, transparent 55%),
+        radial-gradient(ellipse at bottom right, #251747, transparent 55%);
+    background-attachment: fixed;
+}
+
+.container {
+    max-width: 480px;
+    margin: auto;
+    animation: aparecer 0.8s ease;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #42ffad;
+    box-shadow: 0 0 30px #42ffad55;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    letter-spacing: -1px;
+    background: linear-gradient(90deg, #42ffad, #00b7ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.bio {
+    color: #aab5c8;
+    font-size: 14px;
+    margin-top: 10px;
+    line-height: 1.7;
+}
+
+.section-title {
+    color: #8995ab;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin: 30px 0 15px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+    padding: 18px;
+    margin-bottom: 12px;
+    background: #ffffff09;
+    border: 1px solid #ffffff18;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s,
+                box-shadow 0.2s;
+}
+
+.link:hover {
+    transform: translateY(-3px);
+    background: #ffffff15;
+    box-shadow: 0 0 20px #00b7ff33;
+}
+
+.link:active {
+    transform: scale(0.97);
+}
+
+.icon {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    fill: currentColor;
+}
+
+.info {
+    flex: 1;
+    min-width: 0;
+}
+
+.info strong {
+    display: block;
+    font-size: 16px;
+}
+
+.info small {
+    display: block;
+    color: #aab5c8;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.arrow {
+    color: #aab5c8;
+    font-size: 22px;
+}
+
+.discord {
+    background: #5865f222;
+    border-color: #5865f288;
+}
+
+.discord .icon {
+    color: #8791ff;
+}
+
+.instagram {
+    background: #e1306c12;
+    border-color: #e1306c66;
+}
+
+.instagram .icon {
+    color: #ff5599;
+}
+
+.youtube {
+    background: #ff333312;
+    border-color: #ff333366;
+}
+
+.youtube .icon {
+    color: #ff4444;
+}
+
+.mod {
+    background: #42ffad12;
+    border-color: #42ffad88;
+}
+
+.mod strong,
+.mod .icon {
+    color: #42ffad;
+}
+
+.texture {
+    background: #00b7ff12;
+    border-color: #00b7ff66;
+}
+
+.texture .icon {
+    color: #00b7ff;
+}
+
+.pending {
+    opacity: 0.65;
+    cursor: default;
+}
+
+.pending:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.version {
+    display: inline-block;
+    color: #42ffad;
+    background: #42ffad15;
+    border: 1px solid #42ffad44;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    color: #78849a;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 40px;
+}
+
+#notification {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #162b27;
+    border: 1px solid #42ffad;
+    color: #42ffad;
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-size: 14px;
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 100;
+    max-width: 90vw;
+}
+
+#notification.visible {
+    opacity: 1;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <header class="profile">
+
+        <img class="avatar"
+             src="profile.jpg"
+             alt="ImMisael">
+
+        <h1>ImMisael</h1>
+
+        <p class="bio">
+            Geometry Dash • Content Creator<br>
+            Mods, Texture Packs & More
+        </p>
+
+        <span class="version">
+            Official Website
+        </span>
+
+    </header>
+
+    <h2 class="section-title">
+        MIS REDES SOCIALES
+    </h2>
+
+    <!-- DISCORD -->
+
+    <button class="link discord"
+            onclick="copyDiscord()">
+
+        <svg class="icon" viewBox="0 0 24 24">
+            <path d="M20.3 4.4a19 19 0 0 0-4.7-1.5l-.6 1.2a17.5 17.5 0 0 0-6 0l-.6-1.2a19 19 0 0 0-4.7 1.5C.7 8.9-.1 13.3.3 17.6a19 19 0 0 0 5.8 2.9l1.2-2a12 12 0 0 1-1.8-.9l.4-.3a13.5 13.5 0 0 0 12.2 0l.4.3a12 12 0 0 1-1.8.9l1.2 2a19 19 0 0 0 5.8-2.9c.5-5-1-9.3-3.4-13.2ZM8 15c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2S9.1 15 8 15Zm8 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2S17.1 15 16 15Z"/>
+        </svg>
+
+        <div class="info">
+            <strong>Discord</strong>
+            <small>misael5026 • Copiar usuario</small>
+        </div>
+
+        <span class="arrow">⧉</span>
+
+    </button>
+
+    <!-- INSTAGRAM -->
+
+    <a class="link instagram"
+       href="https://www.instagram.com/misaeelolvera/"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <svg class="icon" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18"
+                  rx="5" fill="none"
+                  stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4"
+                    fill="none" stroke="currentColor"
+                    stroke-width="2"/>
+            <circle cx="17.5" cy="6.5" r="1.2"/>
+        </svg>
+
+        <div class="info">
+            <strong>Instagram</strong>
+            <small>@misaeelolvera</small>
+        </div>
+
+        <span class="arrow">›</span>
+
+    </a>
+
+    <!-- YOUTUBE -->
+
+    <a class="link youtube"
+       href="https://www.youtube.com/@misael7231"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <svg class="icon" viewBox="0 0 24 24">
+            <rect x="1" y="4" width="22"
+                  height="16" rx="5"/>
+            <path d="M10 8L17 12L10 16Z"
+                  fill="white"/>
+        </svg>
+
+        <div class="info">
+            <strong>YouTube</strong>
+            <small>Videos y contenido de Geometry Dash</small>
+        </div>
+
+        <span class="arrow">›</span>
+
+    </a>
+
+    <h2 class="section-title">
+        MIS MODS
+    </h2>
+
+    <!-- GD LIVE OVERLAY -->
+
+    <a class="link mod"
+       href="https://github.com/kgrcr2tkyg-cpu/GD-Live-Overlay/releases/tag/1.0.1"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <svg class="icon" viewBox="0 0 24 24">
+            <path d="M3 5h18v14H3z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"/>
+            <path d="M6 9h5v6H6zM13 9h5v2h-5zM13 13h5v2h-5z"/>
+        </svg>
+
+        <div class="info">
+            <strong>GD Live Overlay</strong>
+            <small>v1.0.1 • Windows • OBS Studio</small>
+            <small>Disponible en GitHub</small>
+        </div>
+
+        <span class="arrow">↓</span>
+
+    </a>
+
+    <h2 class="section-title">
+        MIS TEXTURE PACKS
+    </h2>
+
+    <!-- CRYOGEN -->
+
+    <div class="link texture pending">
+
+        <svg class="icon" viewBox="0 0 24 24">
+            <path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"/>
+        </svg>
+
+        <div class="info">
+            <strong>Cryogen 2.2 Port</strong>
+            <small>Descarga próximamente</small>
+        </div>
+
+    </div>
+
+    <!-- MORE CAT ICONS -->
+
+    <div class="link texture pending">
+
+        <svg class="icon" viewBox="0 0 24 24">
+            <path d="M3 3l6 4h6l6-4v13c0 4-4 6-9 6s-9-2-9-6z"/>
+            <circle cx="8" cy="13" r="1.5" fill="#080b14"/>
+            <circle cx="16" cy="13" r="1.5" fill="#080b14"/>
+            <path d="M10 17h4l-2 2z" fill="#080b14"/>
+        </svg>
+
+        <div class="info">
+            <strong>More Cat Icons</strong>
+            <small>Descarga próximamente</small>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">
+        PROYECTOS
+    </h2>
+
+    <!-- GITHUB -->
+
+    <a class="link"
+       href="https://github.com/kgrcr2tkyg-cpu/GD-Live-Overlay"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <svg class="icon" viewBox="0 0 24 24">
+            <path d="M8 5L1 12l7 7 1.5-1.5L4 12l5.5-5.5zM16 5l-1.5 1.5L20 12l-5.5 5.5L16 19l7-7z"/>
+        </svg>
+
+        <div class="info">
+            <strong>GitHub</strong>
+            <small>Código fuente y proyectos</small>
+        </div>
+
+        <span class="arrow">›</span>
+
+    </a>
+
+    <footer>
+        © 2026 ImMisael<br>
+        Geometry Dash Content Creator<br>
+        Made for the GD Community
+    </footer>
+
+</main>
+
+<div id="notification" role="status">
+    Usuario de Discord copiado
+</div>
+
+<script>
+
+let notificationTimer;
+
+function showNotification(message) {
+    const notification =
+        document.getElementById("notification");
+
+    notification.textContent = message;
+    notification.classList.add("visible");
+
+    clearTimeout(notificationTimer);
+
+    notificationTimer = setTimeout(() => {
+        notification.classList.remove("visible");
+    }, 2500);
+}
+
+async function copyDiscord() {
+    try {
+        await navigator.clipboard.writeText("misael5026");
+        showNotification("¡Usuario de Discord copiado!");
+    } catch {
+        window.prompt(
+            "Copia mi usuario de Discord:",
+            "misael5026"
+        );
+    }
+}
+
+</script>
+
+</body>
+</html>
