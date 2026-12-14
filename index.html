@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,7 +8,6 @@
 <title>ImMisael | Official Website</title>
 
 <style>
-
 * {
     margin: 0;
     padding: 0;
@@ -29,7 +29,7 @@ body {
 .container {
     max-width: 480px;
     margin: auto;
-    animation: aparecer 0.8s ease;
+    animation: aparecer .8s ease;
 }
 
 .profile {
@@ -50,7 +50,7 @@ body {
 h1 {
     font-size: 40px;
     letter-spacing: -1px;
-    background: linear-gradient(90deg, #42ffad, #00b7ff);
+    background: linear-gradient(90deg,#42ffad,#00b7ff);
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
@@ -61,6 +61,17 @@ h1 {
     font-size: 14px;
     margin-top: 10px;
     line-height: 1.7;
+}
+
+.version {
+    display: inline-block;
+    color: #42ffad;
+    background: #42ffad15;
+    border: 1px solid #42ffad44;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 11px;
+    margin-top: 15px;
 }
 
 .section-title {
@@ -85,8 +96,7 @@ h1 {
     font-family: inherit;
     text-align: left;
     cursor: pointer;
-    transition: transform 0.2s, background 0.2s,
-                box-shadow 0.2s;
+    transition: transform .2s, background .2s, box-shadow .2s;
 }
 
 .link:hover {
@@ -96,7 +106,7 @@ h1 {
 }
 
 .link:active {
-    transform: scale(0.97);
+    transform: scale(.97);
 }
 
 .icon {
@@ -133,35 +143,28 @@ h1 {
     border-color: #5865f288;
 }
 
-.discord .icon {
-    color: #8791ff;
-}
+.discord .icon { color: #8791ff; }
 
 .instagram {
     background: #e1306c12;
     border-color: #e1306c66;
 }
 
-.instagram .icon {
-    color: #ff5599;
-}
+.instagram .icon { color: #ff5599; }
 
 .youtube {
     background: #ff333312;
     border-color: #ff333366;
 }
 
-.youtube .icon {
-    color: #ff4444;
-}
+.youtube .icon { color: #ff4444; }
 
 .mod {
     background: #42ffad12;
     border-color: #42ffad88;
 }
 
-.mod strong,
-.mod .icon {
+.mod strong, .mod .icon {
     color: #42ffad;
 }
 
@@ -172,27 +175,6 @@ h1 {
 
 .texture .icon {
     color: #00b7ff;
-}
-
-.pending {
-    opacity: 0.65;
-    cursor: default;
-}
-
-.pending:hover {
-    transform: none;
-    box-shadow: none;
-}
-
-.version {
-    display: inline-block;
-    color: #42ffad;
-    background: #42ffad15;
-    border: 1px solid #42ffad44;
-    border-radius: 20px;
-    padding: 5px 12px;
-    font-size: 11px;
-    margin-top: 15px;
 }
 
 footer {
@@ -217,9 +199,8 @@ footer {
     text-align: center;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.3s;
+    transition: opacity .3s;
     z-index: 100;
-    max-width: 90vw;
 }
 
 #notification.visible {
@@ -243,7 +224,6 @@ footer {
         transition: none !important;
     }
 }
-
 </style>
 </head>
 
@@ -251,194 +231,137 @@ footer {
 
 <main class="container">
 
-    <header class="profile">
+<header class="profile">
 
-        <img class="avatar"
-             src="profile.jpg"
-             alt="ImMisael">
+    <img class="avatar"
+         src="./profile.jpg"
+         alt="ImMisael">
 
-        <h1>ImMisael</h1>
+    <h1>ImMisael</h1>
 
-        <p class="bio">
-            Geometry Dash • Content Creator<br>
-            Mods, Texture Packs & More
-        </p>
+    <p class="bio">
+        Geometry Dash • Content Creator<br>
+        Mods, Texture Packs & More
+    </p>
 
-        <span class="version">
-            Official Website
-        </span>
+    <span class="version">Official Website</span>
 
-    </header>
+</header>
 
-    <h2 class="section-title">
-        MIS REDES SOCIALES
-    </h2>
+<h2 class="section-title">MIS REDES SOCIALES</h2>
 
-    <!-- DISCORD -->
+<button class="link discord" onclick="copyDiscord()">
 
-    <button class="link discord"
-            onclick="copyDiscord()">
+    <svg class="icon" viewBox="0 0 24 24">
+        <path d="M20.3 4.4a19 19 0 0 0-4.7-1.5l-.6 1.2a17.5 17.5 0 0 0-6 0l-.6-1.2a19 19 0 0 0-4.7 1.5C.7 8.9-.1 13.3.3 17.6a19 19 0 0 0 5.8 2.9l1.2-2a12 12 0 0 1-1.8-.9l.4-.3a13.5 13.5 0 0 0 12.2 0l.4.3a12 12 0 0 1-1.8.9l1.2 2a19 19 0 0 0 5.8-2.9c.5-5-1-9.3-3.4-13.2ZM8 15c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2S9.1 15 8 15Zm8 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2S17.1 15 16 15Z"/>
+    </svg>
 
-        <svg class="icon" viewBox="0 0 24 24">
-            <path d="M20.3 4.4a19 19 0 0 0-4.7-1.5l-.6 1.2a17.5 17.5 0 0 0-6 0l-.6-1.2a19 19 0 0 0-4.7 1.5C.7 8.9-.1 13.3.3 17.6a19 19 0 0 0 5.8 2.9l1.2-2a12 12 0 0 1-1.8-.9l.4-.3a13.5 13.5 0 0 0 12.2 0l.4.3a12 12 0 0 1-1.8.9l1.2 2a19 19 0 0 0 5.8-2.9c.5-5-1-9.3-3.4-13.2ZM8 15c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2S9.1 15 8 15Zm8 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2S17.1 15 16 15Z"/>
-        </svg>
-
-        <div class="info">
-            <strong>Discord</strong>
-            <small>misael5026 • Copiar usuario</small>
-        </div>
-
-        <span class="arrow">⧉</span>
-
-    </button>
-
-    <!-- INSTAGRAM -->
-
-    <a class="link instagram"
-       href="https://www.instagram.com/misaeelolvera/"
-       target="_blank"
-       rel="noopener noreferrer">
-
-        <svg class="icon" viewBox="0 0 24 24">
-            <rect x="3" y="3" width="18" height="18"
-                  rx="5" fill="none"
-                  stroke="currentColor" stroke-width="2"/>
-            <circle cx="12" cy="12" r="4"
-                    fill="none" stroke="currentColor"
-                    stroke-width="2"/>
-            <circle cx="17.5" cy="6.5" r="1.2"/>
-        </svg>
-
-        <div class="info">
-            <strong>Instagram</strong>
-            <small>@misaeelolvera</small>
-        </div>
-
-        <span class="arrow">›</span>
-
-    </a>
-
-    <!-- YOUTUBE -->
-
-    <a class="link youtube"
-       href="https://www.youtube.com/@misael7231"
-       target="_blank"
-       rel="noopener noreferrer">
-
-        <svg class="icon" viewBox="0 0 24 24">
-            <rect x="1" y="4" width="22"
-                  height="16" rx="5"/>
-            <path d="M10 8L17 12L10 16Z"
-                  fill="white"/>
-        </svg>
-
-        <div class="info">
-            <strong>YouTube</strong>
-            <small>Videos y contenido de Geometry Dash</small>
-        </div>
-
-        <span class="arrow">›</span>
-
-    </a>
-
-    <h2 class="section-title">
-        MIS MODS
-    </h2>
-
-    <!-- GD LIVE OVERLAY -->
-
-    <a class="link mod"
-       href="https://github.com/kgrcr2tkyg-cpu/GD-Live-Overlay/releases/tag/1.0.1"
-       target="_blank"
-       rel="noopener noreferrer">
-
-        <svg class="icon" viewBox="0 0 24 24">
-            <path d="M3 5h18v14H3z"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"/>
-            <path d="M6 9h5v6H6zM13 9h5v2h-5zM13 13h5v2h-5z"/>
-        </svg>
-
-        <div class="info">
-            <strong>GD Live Overlay</strong>
-            <small>v1.0.1 • Windows • OBS Studio</small>
-            <small>Disponible en GitHub</small>
-        </div>
-
-        <span class="arrow">↓</span>
-
-    </a>
-
-    <h2 class="section-title">
-        MIS TEXTURE PACKS
-    </h2>
-
-    <!-- CRYOGEN -->
-
-    <div class="link texture pending">
-
-        <svg class="icon" viewBox="0 0 24 24">
-            <path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"/>
-        </svg>
-
-        <div class="info">
-            <strong>Cryogen 2.2 Port</strong>
-            <small>Descarga próximamente</small>
-        </div>
-
+    <div class="info">
+        <strong>Discord</strong>
+        <small>misael5026 • Copiar usuario</small>
     </div>
 
-    <!-- MORE CAT ICONS -->
+    <span class="arrow">⧉</span>
+</button>
 
-    <div class="link texture pending">
+<a class="link instagram"
+   href="https://www.instagram.com/misaeelolvera/"
+   target="_blank" rel="noopener noreferrer">
 
-        <svg class="icon" viewBox="0 0 24 24">
-            <path d="M3 3l6 4h6l6-4v13c0 4-4 6-9 6s-9-2-9-6z"/>
-            <circle cx="8" cy="13" r="1.5" fill="#080b14"/>
-            <circle cx="16" cy="13" r="1.5" fill="#080b14"/>
-            <path d="M10 17h4l-2 2z" fill="#080b14"/>
-        </svg>
+    <span class="icon">◎</span>
 
-        <div class="info">
-            <strong>More Cat Icons</strong>
-            <small>Descarga próximamente</small>
-        </div>
-
+    <div class="info">
+        <strong>Instagram</strong>
+        <small>@misaeelolvera</small>
     </div>
 
-    <h2 class="section-title">
-        PROYECTOS
-    </h2>
+    <span class="arrow">›</span>
+</a>
 
-    <!-- GITHUB -->
+<a class="link youtube"
+   href="https://www.youtube.com/@misael7231"
+   target="_blank" rel="noopener noreferrer">
 
-    <a class="link"
-       href="https://github.com/kgrcr2tkyg-cpu/GD-Live-Overlay"
-       target="_blank"
-       rel="noopener noreferrer">
+    <span class="icon">▶</span>
 
-        <svg class="icon" viewBox="0 0 24 24">
-            <path d="M8 5L1 12l7 7 1.5-1.5L4 12l5.5-5.5zM16 5l-1.5 1.5L20 12l-5.5 5.5L16 19l7-7z"/>
-        </svg>
+    <div class="info">
+        <strong>YouTube</strong>
+        <small>Videos y contenido de Geometry Dash</small>
+    </div>
 
-        <div class="info">
-            <strong>GitHub</strong>
-            <small>Código fuente y proyectos</small>
-        </div>
+    <span class="arrow">›</span>
+</a>
 
-        <span class="arrow">›</span>
+<h2 class="section-title">MIS MODS</h2>
 
-    </a>
+<a class="link mod"
+   href="https://github.com/kgrcr2tkyg-cpu/GD-Live-Overlay/releases/tag/1.0.1"
+   target="_blank" rel="noopener noreferrer">
 
-    <footer>
-        © 2026 ImMisael<br>
-        Geometry Dash Content Creator<br>
-        Made for the GD Community
-    </footer>
+    <span class="icon">📦</span>
+
+    <div class="info">
+        <strong>GD Live Overlay</strong>
+        <small>v1.0.1 • Windows • OBS Studio</small>
+        <small>Descargar desde GitHub</small>
+    </div>
+
+    <span class="arrow">↓</span>
+</a>
+
+<h2 class="section-title">MIS TEXTURE PACKS</h2>
+
+<a class="link texture"
+   href="./Cryogen-2.2-Port.zip"
+   download="Cryogen-2.2-Port.zip">
+
+    <span class="icon">❄</span>
+
+    <div class="info">
+        <strong>Cryogen 2.2 Port</strong>
+        <small>Texture Pack • Geometry Dash 2.2</small>
+        <small>Descargar ZIP</small>
+    </div>
+
+    <span class="arrow">↓</span>
+</a>
+
+<a class="link texture"
+   href="./More-Cat-Icons.zip"
+   download="More-Cat-Icons.zip">
+
+    <span class="icon">🐱</span>
+
+    <div class="info">
+        <strong>More Cat Icons</strong>
+        <small>Cat Icons • Geometry Dash</small>
+        <small>Descargar ZIP</small>
+    </div>
+
+    <span class="arrow">↓</span>
+</a>
+
+<h2 class="section-title">PROYECTOS</h2>
+
+<a class="link"
+   href="https://github.com/kgrcr2tkyg-cpu/GD-Live-Overlay"
+   target="_blank" rel="noopener noreferrer">
+
+    <span class="icon">💻</span>
+
+    <div class="info">
+        <strong>GitHub</strong>
+        <small>Código fuente y proyectos</small>
+    </div>
+
+    <span class="arrow">›</span>
+</a>
+
+<footer>
+    © 2026 ImMisael<br>
+    Geometry Dash Content Creator<br>
+    Made for the GD Community
+</footer>
 
 </main>
 
@@ -447,12 +370,10 @@ footer {
 </div>
 
 <script>
-
 let notificationTimer;
 
 function showNotification(message) {
-    const notification =
-        document.getElementById("notification");
+    const notification = document.getElementById("notification");
 
     notification.textContent = message;
     notification.classList.add("visible");
@@ -469,13 +390,9 @@ async function copyDiscord() {
         await navigator.clipboard.writeText("misael5026");
         showNotification("¡Usuario de Discord copiado!");
     } catch {
-        window.prompt(
-            "Copia mi usuario de Discord:",
-            "misael5026"
-        );
+        window.prompt("Copia mi usuario de Discord:", "misael5026");
     }
 }
-
 </script>
 
 </body>
